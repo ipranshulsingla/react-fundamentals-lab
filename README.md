@@ -94,3 +94,7 @@ scripts/               ← the check/progress tooling; you never need to touch i
 See [MENTOR.md](MENTOR.md) for how to run this with a group, how to review the
 "explain it back" answers, and how to check that every test is passable
 (`npm run verify-solutions`).
+
+## License
+
+[MIT](LICENSE)
