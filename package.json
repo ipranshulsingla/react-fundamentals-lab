@@ -10,7 +10,9 @@
     "progress": "node scripts/progress.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
-    "verify-solutions": "SOLUTIONS=1 vitest run"
+    "verify-solutions": "node scripts/solutions-vault.mjs ensure && SOLUTIONS=1 vitest run",
+    "solutions:lock": "node scripts/solutions-vault.mjs lock",
+    "solutions:unlock": "node scripts/solutions-vault.mjs unlock"
   },
   "engines": {
     "node": ">=20"

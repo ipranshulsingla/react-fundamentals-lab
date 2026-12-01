@@ -85,7 +85,7 @@ modules/
     Counter.jsx        ← starter file: YOU edit this
     Counter.test.jsx   ← the spec: read it, don't edit it
     playground.jsx     ← shows your component in `npm run dev`
-solutions/             ← reference answers for mentors (see HOW-TO-LEARN.md before opening)
+solutions.vault        ← reference answers, encrypted. Mentors unlock them (see MENTOR.md)
 scripts/               ← the check/progress tooling; you never need to touch it
 ```
 
@@ -93,7 +93,8 @@ scripts/               ← the check/progress tooling; you never need to touch i
 
 See [MENTOR.md](MENTOR.md) for how to run this with a group, how to review the
 "explain it back" answers, and how to check that every test is passable
-(`npm run verify-solutions`).
+(`npm run verify-solutions`). The reference solutions are in an encrypted
+file, `solutions.vault`; mentors get the password separately.
 
 ## License
 

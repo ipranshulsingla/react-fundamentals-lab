@@ -22,8 +22,10 @@ weights doesn't make you stronger.
    [MDN](https://developer.mozilla.org). Reading docs is a skill too.
 3. **Don't edit the `.test.jsx` files.** They are the spec. If a test seems
    wrong, read it again slowly; it is usually telling you something.
-4. **Don't open `solutions/` until you've made three honest attempts.** Then read
-   the solution, close it, and **type your own version from memory**.
+4. **There are no answers to peek at.** The reference solutions are encrypted in
+   `solutions.vault`, and only mentors have the password. If you're still stuck
+   after three honest attempts, ask your mentor to walk you through the solution.
+   Then close it and **type your own version from memory**.
 5. **Predict before you run.** Every README has a "Predict" section. Write your
    guess in `NOTES.md` *before* checking. Being wrong is where the learning is.
 6. **Explain it back.** A module is finished when the tests pass *and* you can
@@ -61,7 +63,7 @@ full debugging method. A fix you can't explain is a guess that happened to work.
 4. Open the **Hints** section at the bottom of the README. One hint at a time.
 5. Ask a human: a mentor or a teammate. Explaining your problem out loud often
    solves it.
-6. After three honest attempts: read the solution, close it, write it yourself.
+6. After three honest attempts: ask a mentor to go through the solution with you, then write it yourself.
 
 ## Pace
 
